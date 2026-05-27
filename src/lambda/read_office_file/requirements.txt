@@ -1,4 +1,4 @@
-urllib3<2
+urllib3<3
 lxml
 python-docx
 python-pptx
@@ -7,6 +7,6 @@ s3fs
 networkx
 pandas
 openpyxl
-unstructured==0.17.2
-langchain==0.3.25
-langchain-community==0.3.25
+unstructured==0.18.18
+langchain==0.3.30
+langchain-community==0.3.27
